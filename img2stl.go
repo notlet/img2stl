@@ -386,9 +386,10 @@ func main() {
 	invert := flag.Bool("i", false, "raise the white areas instead of the black ones")
 	output := flag.String("o", "", "output file name (when empty same as input)")
 
-
 	var version *bool
-	if COMMIT != "" { version = flag.Bool("v", false, "print version and exit") }
+	if COMMIT != "" {
+		version = flag.Bool("v", false, "print version and exit")
+	}
 
 	flag.Usage = func() {
 		fmt.Fprintf(os.Stderr, "usage: %s [options] input.png\n", os.Args[0])
